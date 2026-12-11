@@ -54,6 +54,7 @@ Free, no-signup tools for visiting and living in Japan, plus small tools for fou
 
 ### Founders, creators and marketers
 
+- [Agent Outbox Check](https://akiba-labs.github.io/agent-outbox-check/) — free pre-send check for an email or message an AI agent drafted: extra or Bcc recipients, reply-all, secrets and card numbers, money or legal promises, missing attachments, placeholders. Client-side, nothing stored. Pattern checks, not legal or security advice.
 - [Ads Risk Check](https://akiba-labs.github.io/ads-risk-check/) — Paste a Google/Meta Ads notice → HIGH/MED/LOW educational risk card. Not legal advice.
 - [AI Bottleneck Map](https://akiba-labs.github.io/ai-bottleneck-map/) — Free interactive map of AI infrastructure bottlenecks. Not investment advice.
 - [Appgate Pack](https://akiba-labs.github.io/appgate-pack/) — Free App Store wrapper / Guideline 4.2–4.3 precheck for Capacitor & WebView apps. Not legal advice.
