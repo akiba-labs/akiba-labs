@@ -27,6 +27,7 @@ Free, no-signup tools for visiting and living in Japan, plus small tools for fou
 ### Living and working in Japan
 
 - [Savings in Japan by Prefecture](https://akiba-labs.github.io/savings-japan/) — how long would your savings last in Japan? Monthly cost and months of runway in all 47 prefectures, from official 家計調査 2025 and 住宅・土地統計調査 2023 data. Not financial advice.
+- [What Your Yen Buys Now vs 2015](https://akiba-labs.github.io/yen-buying-power/) — enter an amount and see, item by item, what ¥X in 2015 buys now (rice, eggs, bread, utilities, rent, fares) plus nominal vs real wages, from official 総務省 CPI and 厚労省 wage data. Not financial advice.
 - [Japan Visa Fee](https://akiba-labs.github.io/japan-visa-fee/) — Free Japan visa / residence permit fee calculator for the Oct 1, 2026 revision. Not legal advice.
 - [Japan Visa Renewal](https://akiba-labs.github.io/japan-visa-renewal/) — Free checker: when to renew a visa (period of stay) or residence card in Japan. Window, last day, special period, 2026-10 fees.
 - [Japan Reentry Check](https://akiba-labs.github.io/japan-reentry-check/) — Free checker: when must a foreign resident be back in Japan? Deemed re-entry (みなし再入国), re-entry permit, pending-renewal special period.
@@ -51,6 +52,7 @@ Free, no-signup tools for visiting and living in Japan, plus small tools for fou
 
 - [Review Reply Polisher](https://akiba-labs.github.io/review-reply/) — free checker for dental clinics replying to Google reviews: flags privacy risks, stock phrases and defensive tone, and suggests a safer reply. EN + JP.
 - [AI Clinic Check](https://akiba-labs.github.io/ai-clinic-check/) — free 15-point checklist for dental clinics on the signals maps and AI assistants use (Google Business Profile, reviews, website schema, after-hours phone); 0–100 score and top 3 fixes.
+- [AI Receptionist Test-Call Scorecard](https://akiba-labs.github.io/ai-receptionist-scorecard/) — free 12-call scorecard for dental clinics testing any vendor's AI phone receptionist (after-hours emergency, booking, AI disclosure, privacy, hand-off). Score 0–100 with a READY / FIX / NOT SAFE verdict. Not legal, medical, or HIPAA advice.
 
 ### Founders, creators and marketers
 
