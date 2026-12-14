@@ -40,6 +40,7 @@ Free, no-signup tools for visiting and living in Japan, plus small tools for fou
 - [Japan My Number Card Check](https://akiba-labs.github.io/japan-mynumber-card-check/) — Free checker: when your Japan My Number Card expires and what to do (foreign residents' period-of-stay rule, 2-month extension, e-cert, マイナ保険証…
 - [Japan Medical Cost Cap](https://akiba-labs.github.io/japan-medical-cost-cap/) — Free Japan 高額療養費 (high-cost medical expense) calculator: monthly cap, refund, yearly cap, Aug 2027 change, claim deadline.
 - [Japan Overseas Dependents](https://akiba-labs.github.io/japan-overseas-dependents/) — Free checker + keyless API: can I claim my family abroad as dependents on Japanese taxes? ¥380k rule, 2026 amounts, documents.
+- [Overseas Dependent Deduction (国外扶養控除) Fact Check](https://akiba-labs.github.io/overseas-dependent-deduction/) — calm TRUE / PARTLY / FALSE check of common 国外扶養控除 claims (2023+ age rules, ¥380k remittance, documents) plus a browser eligibility checker, from NTA sources. Not tax advice.
 - [Japan Leaving Tax](https://akiba-labs.github.io/japan-leaving-tax/) — Free checker for leaving Japan: resident tax (住民税) still owed, tax agent (納税管理人), final-salary lump sum, 準確定申告 and 転出届 deadlines.
 - [Japan Job Loss](https://akiba-labs.github.io/japan-job-loss/) — Free checker for losing a job in Japan.
 
