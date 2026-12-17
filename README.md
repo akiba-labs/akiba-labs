@@ -54,6 +54,9 @@ Free, no-signup tools for visiting and living in Japan, plus small tools for fou
 - [Review Reply Polisher](https://akiba-labs.github.io/review-reply/) — free checker for dental clinics replying to Google reviews: flags privacy risks, stock phrases and defensive tone, and suggests a safer reply. EN + JP.
 - [AI Clinic Check](https://akiba-labs.github.io/ai-clinic-check/) — free 15-point checklist for dental clinics on the signals maps and AI assistants use (Google Business Profile, reviews, website schema, after-hours phone); 0–100 score and top 3 fixes.
 - [AI Receptionist Test-Call Scorecard](https://akiba-labs.github.io/ai-receptionist-scorecard/) — free 12-call scorecard for dental clinics testing any vendor's AI phone receptionist (after-hours emergency, booking, AI disclosure, privacy, hand-off). Score 0–100 with a READY / FIX / NOT SAFE verdict. Not legal, medical, or HIPAA advice.
+- [Dental Missed-Call Cost Calculator](https://akiba-labs.github.io/dental-missed-call-cost/) — free estimate of missed new patients and lost revenue per month from your own call numbers, with a low/high range and a one-week call-log checklist. Client-side, nothing stored. Estimates only, not financial advice.
+- [Dental Front-Desk Cost: Staff vs Staff + AI](https://akiba-labs.github.io/dental-front-desk-cost/) — free comparison of today's front desk against a second wage plus an AI tool, task by task (emergencies, upset patients and money talks stay human). Example numbers are labeled assumptions. Not legal, medical, or financial advice.
+- [Dental Review-Request Kit](https://akiba-labs.github.io/dental-review-request-kit/) — free kit for a US dental office to ask every patient for a Google review the same way: short and long SMS, email and QR-card text, with no review gating or incentives. Nothing stored. Not legal, medical, or financial advice.
 
 ### Founders, creators and marketers
 
