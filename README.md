@@ -57,6 +57,8 @@ Free, no-signup tools for visiting and living in Japan, plus small tools for fou
 - [Dental Missed-Call Cost Calculator](https://akiba-labs.github.io/dental-missed-call-cost/) — free estimate of missed new patients and lost revenue per month from your own call numbers, with a low/high range and a one-week call-log checklist. Client-side, nothing stored. Estimates only, not financial advice.
 - [Dental Front-Desk Cost: Staff vs Staff + AI](https://akiba-labs.github.io/dental-front-desk-cost/) — free comparison of today's front desk against a second wage plus an AI tool, task by task (emergencies, upset patients and money talks stay human). Example numbers are labeled assumptions. Not legal, medical, or financial advice.
 - [Dental Review-Request Kit](https://akiba-labs.github.io/dental-review-request-kit/) — free kit for a US dental office to ask every patient for a Google review the same way: short and long SMS, email and QR-card text, with no review gating or incentives. Nothing stored. Not legal, medical, or financial advice.
+- [Will AI recommend your clinic? Prompt test](https://akiba-labs.github.io/ai-visibility-test/) — free 6-prompt test for dental clinics to paste answers from ChatGPT, Gemini, Perplexity, or Claude and see mention rate, share of voice, and 3 fixes. Nothing sent or stored. A sample, not a ranking. Not marketing advice.
+- [Dental PMS AI-Integration Checker](https://akiba-labs.github.io/dental-pms-ai-check/) — free checker for US dental offices to see how AI receptionists connect to common practice-management systems and what to ask a vendor before signing. Client-side, nothing stored. General info, not legal or technical advice.
 
 ### Founders, creators and marketers
 
