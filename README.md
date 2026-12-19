@@ -4,6 +4,8 @@ Free, no-signup tools for visiting and living in Japan, plus small tools for fou
 
 **All tools: https://akiba-labs.github.io/** · machine-readable list: [llms.txt](https://akiba-labs.github.io/llms.txt)
 
+Remote MCP for AI agents: [Free Agent Tools](https://free-agent-tools.vercel.app) (`https://free-agent-tools.vercel.app/mcp`) — 43 free, no-auth deterministic tools.
+
 
 ### Visiting Japan
 
@@ -59,6 +61,7 @@ Free, no-signup tools for visiting and living in Japan, plus small tools for fou
 - [Dental Review-Request Kit](https://akiba-labs.github.io/dental-review-request-kit/) — free kit for a US dental office to ask every patient for a Google review the same way: short and long SMS, email and QR-card text, with no review gating or incentives. Nothing stored. Not legal, medical, or financial advice.
 - [Will AI recommend your clinic? Prompt test](https://akiba-labs.github.io/ai-visibility-test/) — free 6-prompt test for dental clinics to paste answers from ChatGPT, Gemini, Perplexity, or Claude and see mention rate, share of voice, and 3 fixes. Nothing sent or stored. A sample, not a ranking. Not marketing advice.
 - [Dental PMS AI-Integration Checker](https://akiba-labs.github.io/dental-pms-ai-check/) — free checker for US dental offices to see how AI receptionists connect to common practice-management systems and what to ask a vendor before signing. Client-side, nothing stored. General info, not legal or technical advice.
+- [AI Receptionist Call-Log Failure Audit](https://akiba-labs.github.io/ai-call-failure-audit/) — free client-side audit for a dental clinic to enter a week or month of AI receptionist call logs and see real task-completion rate, true cost per booked new patient including staff callback labor, top failure mode, and a 5-point fix list. Runs in your browser, nothing stored. Not a vendor benchmark; not legal, medical, or financial advice.
 
 ### Founders, creators and marketers
 
